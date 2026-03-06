@@ -10,3 +10,11 @@ offset_right = 40.0
 offset_bottom = 23.0
 text = "helloworld
 "
+
+[node name="Label2" type="Label" parent="." unique_id=954844690]
+offset_left = -2.0
+offset_top = 45.0
+offset_right = 83.0
+offset_bottom = 94.0
+text = "hello again
+"
