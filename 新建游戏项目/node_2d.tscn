@@ -18,3 +18,11 @@ offset_right = 83.0
 offset_bottom = 94.0
 text = "hello again
 "
+
+[node name="Label3" type="Label" parent="." unique_id=193050300]
+offset_left = -10.0
+offset_top = 164.0
+offset_right = 117.0
+offset_bottom = 213.0
+text = "hello againagain
+"
